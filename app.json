@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "DOT311 Hafta 11",
+    "slug": "dot311-hafta11",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "dot311-hafta11",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "web": { "bundler": "metro" }
+  }
+}

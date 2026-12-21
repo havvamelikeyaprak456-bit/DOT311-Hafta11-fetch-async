@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.idea/
+.DS_Store
+*.tsbuildinfo
+npm-debug.*
+.env
+.env*.local
+*.keystore
+*.jks
+*.pem
+*.key
+/android
+/ios
